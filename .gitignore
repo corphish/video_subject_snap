@@ -1,0 +1,32 @@
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Python Virtual Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# AI Model Checkpoints
+*.pt
+*.pth
+*.onnx
+runs/
+
+# Video Input and Output Files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Imageio/FFmpeg temp files
+imageio/
